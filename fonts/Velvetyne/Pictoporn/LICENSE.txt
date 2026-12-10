@@ -1,0 +1,1 @@
+CC BY-SA per the font file's copyright field; the README also links the GNU GPL (no license file in the Pictoporn repo). Source: https://github.com/velvetyne/Pictoporn

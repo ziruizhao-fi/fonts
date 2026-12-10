@@ -1,0 +1,87 @@
+# macOS
+.DS_Store
+
+# Not redistributable in a public repo: ITF Free Font License (Fontshare) and fonts with custom/unclear terms.
+# They stay on the local machine; fonts/FONTS.md links to where to get them.
+/fonts/Fontshare/Aktura/
+/fonts/Fontshare/Alpino/
+/fonts/Fontshare/Amulya/
+/fonts/Fontshare/Array/
+/fonts/Fontshare/Author/
+/fonts/Fontshare/Bespoke Sans/
+/fonts/Fontshare/Bespoke Serif/
+/fonts/Fontshare/Bespoke Slab/
+/fonts/Fontshare/Bespoke Stencil/
+/fonts/Fontshare/Bevellier/
+/fonts/Fontshare/Bonny/
+/fonts/Fontshare/Boska/
+/fonts/Fontshare/Boxing/
+/fonts/Fontshare/Britney/
+/fonts/Fontshare/Cabinet Grotesk/
+/fonts/Fontshare/Chillax/
+/fonts/Fontshare/Chubbo/
+/fonts/Fontshare/Clash Display/
+/fonts/Fontshare/Clash Grotesk/
+/fonts/Fontshare/Comico/
+/fonts/Fontshare/Erode/
+/fonts/Fontshare/Excon/
+/fonts/Fontshare/Expose/
+/fonts/Fontshare/Gambarino/
+/fonts/Fontshare/Gambetta/
+/fonts/Fontshare/General Sans/
+/fonts/Fontshare/Hoover/
+/fonts/Fontshare/Kihim/
+/fonts/Fontshare/Kohinoor Zerone/
+/fonts/Fontshare/Kola/
+/fonts/Fontshare/Melodrama/
+/fonts/Fontshare/Neco/
+/fonts/Fontshare/New Title/
+/fonts/Fontshare/Nippo/
+/fonts/Fontshare/Pally/
+/fonts/Fontshare/Panchang/
+/fonts/Fontshare/Paquito/
+/fonts/Fontshare/Pencerio/
+/fonts/Fontshare/Pilcrow Rounded/
+/fonts/Fontshare/Plein/
+/fonts/Fontshare/Pramukh Rounded/
+/fonts/Fontshare/Quilon/
+/fonts/Fontshare/RX100/
+/fonts/Fontshare/Ranade/
+/fonts/Fontshare/Recia/
+/fonts/Fontshare/Rosaline/
+/fonts/Fontshare/Rowan/
+/fonts/Fontshare/Satoshi/
+/fonts/Fontshare/Segment/
+/fonts/Fontshare/Sentient/
+/fonts/Fontshare/Sharpie/
+/fonts/Fontshare/Stardom/
+/fonts/Fontshare/Striper/
+/fonts/Fontshare/Styro/
+/fonts/Fontshare/Supreme/
+/fonts/Fontshare/Switzer/
+/fonts/Fontshare/Synonym/
+/fonts/Fontshare/Tabular/
+/fonts/Fontshare/Tanker/
+/fonts/Fontshare/Technor/
+/fonts/Fontshare/Telma/
+/fonts/Fontshare/Trench Slab/
+/fonts/Fontshare/Zina/
+/fonts/Fontshare/Zodiak/
+/fonts/Fontain/OCR-A/
+/fonts/Fontain/Paperwork/
+/fonts/Fontain/Pressuru/
+/fonts/Modify/Punk Nova/
+/fonts/Uncut/BDO Grotesk/
+/fonts/Uncut/Destra/
+/fonts/Uncut/Escapist Diaries/
+/fonts/Uncut/Gnu Grotesk/
+/fonts/Uncut/Heming/
+/fonts/Uncut/Imogen/
+/fonts/Uncut/LC Mogi/
+/fonts/Uncut/Libre Office Sans/
+/fonts/Uncut/Paragon/
+/fonts/Uncut/Saint/
+/fonts/Uncut/Trille/
+/fonts/Uncut/Utara/
+/fonts/Uncut/Vorsik/
+/fonts/Uncut/Zarathustra/

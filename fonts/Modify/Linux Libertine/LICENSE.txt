@@ -1,0 +1,1 @@
+License: SIL Open Font License, 1.1; GNU General Public License (as stated at https://usemodify.com/fonts/linux-libertine/)
