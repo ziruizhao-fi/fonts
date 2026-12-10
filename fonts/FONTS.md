@@ -1,6 +1,6 @@
 # Free & open-source font library
 
-Downloaded on 2026-12-10 from eight free / libre type sources: **495 families, 3050 font files (788 MB)**.
+Downloaded on 2026-12-10 from eight free / libre type sources: **444 families, 2263 font files (653 MB)**.
 
 ## How the folder is organized
 
@@ -17,32 +17,34 @@ Desktop formats are kept (OTF first, TTF when there is no OTF, plus variable fon
 
 Fonts listed on more than one site are saved only once, using the most complete copy, and their entry says where else they are listed.
 
+Extremely common, generic families were removed on purpose: Google Fonts' 100 most popular families (e.g. Roboto, Inter, Montserrat, Poppins) and stand-ins for system fonts (Liberation, DejaVu, FreeSans/FreeSerif/FreeMono, Nimbus Sans L, TeX Gyre Heros, Computer Modern, Courier Prime, Comic Neue, Caladea).
+
 | Source | Families | Files | Link |
 |---|---:|---:|---|
-| [Fontshare](#fontshare) | 98 | 886 | https://www.fontshare.com/ |
-| [Open Foundry](#open-foundry) | 17 | 260 | https://open-foundry.com/ |
+| [Fontshare](#fontshare) | 81 | 684 | https://www.fontshare.com/ |
+| [Open Foundry](#open-foundry) | 11 | 69 | https://open-foundry.com/ |
 | [Collletttivo](#collletttivo) | 16 | 70 | https://www.collletttivo.it/typefaces |
-| [Uncut](#uncut) | 132 | 769 | https://uncut.wtf/ |
-| [Fontain](#fontain) | 41 | 190 | https://www.fontain.org/ |
-| [Modify](#modify) | 152 | 723 | https://usemodify.com/ |
+| [Uncut](#uncut) | 126 | 625 | https://uncut.wtf/ |
+| [Fontain](#fontain) | 31 | 104 | https://www.fontain.org/ |
+| [Modify](#modify) | 140 | 559 | https://usemodify.com/ |
 | [Tunera](#tunera) | 20 | 126 | https://www.tunera.xyz/ |
 | [Velvetyne](#velvetyne) | 19 | 26 | https://github.com/velvetyne |
 
 ## Browse by category
 
-**Sans serif** (190): Abordage, Absans, Aileron, Alpino, Alte DIN 1451, Amiamie, Amulya, Apfel Grotezk, Archivo, Arimo, Asap, Aspekta, AUTHENTIC Sans, Author, Barlaxent, Barlow, Basic, BDO Grotesk, Be Vietnam Pro, Bebas Neue, Beon, Berlin Grotesk, Bertioga Sans, Bespoke Sans, Breite, Breite Grotesk, C reduci, Cabinet Grotesk, CAT Neuzeit, Chillax, Chivo, Clash Display, Clash Grotesk, Clear Sans, CMRDD, Comic Neue, Cooper Hewitt, Cotham Sans, Dauphine, DiamondGrotesk, DINdong, DINish, Dosis, Elvenes, Epilogue, Evening, Excon, Expose, Familjen Grotesk, Ferrite core, Fibel, Fibel Nord, Fira Sans, Format 1452, FreeSans, Fudd, Galgo Condensed, Garcia, Geist, General Sans, Gidole, Giphurs, Gnu Grotesk, Grammatika Regular, Half, Hangul, Hanken, Hasköy, Hauora Sans, Hedvig Letters Sans, Helmet, Hibana, Hind, HK Grotesk, Inclusive Sans, Inria, Instrument Sans, Inter, Junction, Karla, Karmilla, Karrik, Khand, Kulim Park, League Gothic, Liberation Sans, Libre Office Sans, Liga Sans, Lil Grotesk, Limousine, Linux Libertine, LT Institute, Lunchtype, M+ Type 1, Manifont Grotesk, Manosque, Manrope, Marynata, Mattone, Melodrama, Merriweather Sans, Micro Grotesk, Miedinger, Milford, Milkman, Moche, Montserrat, National Park Typeface, New Title, Nighthawk, Nimbus Sans L, Not Comic, Now Alt, Nunito, Opening Hours Sans, Optician Sans, osifont, Oswald, Outfit, Overpass, Overused Grotesk, Pally, Panamera, Panchang, Paysage, Perun, Pilcrow Rounded, Plein, Plus Jakarta Sans, Poppins, Pramukh Rounded, Pressuru, Pretendard, Prodigy Sans, Project Blackbird, PropCourier Sans, PT Sans, Ptah, Public Sans, Quicksand, Quilon, Québec, Rag, Rajdhani, Raleway, Ranade, Red Hat Display, Reglo, Roboto, Ronzino, Rosario, Roundo, Rubik, Rumeur, Sani Trixie Sans, Satoshi, Simple Print, Sinkin Sans, Solitus, Sora, Source Sans Pro, Space Grotesk, Spline Sans, Sporting Grotesque, Standard, Supreme, Swansea, Switzer, Synonym, Tanker, Tanklager, TASA Orbiter, Techna Sans, Technor, Teko, TeX Gyre Heros, Titillium, Tuffy, Uncut Sans, Utara, Vegur, Vercetti, Version, Violet Sans, Vorsik, W droge, Work Avec, Work Sans, Xolonium, Zen Kaku Gothic New
+**Sans serif** (160): Abordage, Absans, Aileron, Alpino, Alte DIN 1451, Amiamie, Amulya, Apfel Grotezk, Asap, Aspekta, AUTHENTIC Sans, Author, Barlaxent, Basic, BDO Grotesk, Be Vietnam Pro, Beon, Berlin Grotesk, Bertioga Sans, Bespoke Sans, Breite, Breite Grotesk, C reduci, Cabinet Grotesk, CAT Neuzeit, Chillax, Chivo, Clash Display, Clash Grotesk, Clear Sans, CMRDD, Cooper Hewitt, Cotham Sans, Dauphine, DiamondGrotesk, DINdong, DINish, Dosis, Elvenes, Epilogue, Evening, Excon, Expose, Familjen Grotesk, Ferrite core, Fibel, Fibel Nord, Format 1452, Fudd, Galgo Condensed, Garcia, General Sans, Gidole, Giphurs, Gnu Grotesk, Grammatika Regular, Half, Hangul, Hanken, Hasköy, Hauora Sans, Hedvig Letters Sans, Helmet, Hibana, Hind, HK Grotesk, Inclusive Sans, Inria, Instrument Sans, Junction, Karmilla, Karrik, Khand, Kulim Park, League Gothic, Libre Office Sans, Liga Sans, Lil Grotesk, Limousine, Linux Libertine, LT Institute, Lunchtype, M+ Type 1, Manifont Grotesk, Manosque, Marynata, Mattone, Melodrama, Merriweather Sans, Micro Grotesk, Miedinger, Milford, Milkman, Moche, National Park Typeface, New Title, Nighthawk, Not Comic, Now Alt, Opening Hours Sans, Optician Sans, osifont, Overpass, Overused Grotesk, Pally, Panamera, Panchang, Paysage, Perun, Pilcrow Rounded, Plein, Pramukh Rounded, Pressuru, Pretendard, Prodigy Sans, Project Blackbird, PropCourier Sans, Ptah, Quilon, Québec, Rag, Rajdhani, Ranade, Red Hat Display, Reglo, Ronzino, Rosario, Roundo, Rumeur, Sani Trixie Sans, Satoshi, Simple Print, Sinkin Sans, Solitus, Spline Sans, Sporting Grotesque, Standard, Supreme, Swansea, Switzer, Synonym, Tanker, Tanklager, TASA Orbiter, Techna Sans, Technor, Teko, Titillium, Tuffy, Uncut Sans, Utara, Vegur, Vercetti, Version, Violet Sans, Vorsik, W droge, Work Avec, Xolonium, Zen Kaku Gothic New
 
-**Serif** (73): Aquis, Avara, Bagnard, Bespoke Serif, BIZ UDPMincho, Bluu Next, Bonny, Boska, Caladea, Career, Charis SIL, Cormorant, Crimson Pro, Daubenton, EB Garamond, Equateur, Erode, Fraunces, FreeSerif, Gambarino, Gambetta, Garamon(d-t), Gloock, Halibut, Happy Times at the IKOB, Hedvig Letters Serif, Herbiflora, Honoka Mincho, Indira K, Inknut Antiqua, Instrument Serif, Isenheim, Junicode, Karma, Latitude, Libre Baskerville, Libre Caslon, Literata, Lora, LT Remark, Lucette, Luperca, Maname, Mazius Display, Medio, Meta Old French, Minipax, Montagu Slab, Nanook, Neco, Neo Euler, Nyght Serif, Old Standard TT, Ortica, Paragon, Playfair Display, PT Serif, Quattrocento, Recia, Redaction, Rowan, Sentient, Sneaky Times, Source Serif Pro, Sprat, Times Newer Roman, Unna, Vintage Propagandist, Vollkorn, Wavy, Young Serif, Zarathustra, Zodiak
+**Serif** (64): Aquis, Avara, Bagnard, Bespoke Serif, BIZ UDPMincho, Bluu Next, Bonny, Boska, Career, Charis SIL, Cormorant, Crimson Pro, Daubenton, Equateur, Erode, Gambarino, Gambetta, Garamon(d-t), Gloock, Halibut, Happy Times at the IKOB, Hedvig Letters Serif, Herbiflora, Honoka Mincho, Indira K, Inknut Antiqua, Isenheim, Junicode, Karma, Latitude, Libre Caslon, Literata, LT Remark, Lucette, Luperca, Maname, Mazius Display, Medio, Meta Old French, Minipax, Montagu Slab, Nanook, Neco, Neo Euler, Nyght Serif, Old Standard TT, Ortica, Paragon, Quattrocento, Recia, Redaction, Rowan, Sentient, Sneaky Times, Source Serif Pro, Sprat, Times Newer Roman, Unna, Vintage Propagandist, Vollkorn, Wavy, Young Serif, Zarathustra, Zodiak
 
 **Slab serif** (7): Bespoke Slab, Canola, Hoover, MetaAccanthis, Paquito, Sean, Trench Slab
 
-**Monospace** (76): 3270, A MONO, Anka-Coder, Anonymous Pro, APL333, Azeret Mono, Basically A Mono, BIZ UDMincho, CATV 6X12 9, ChicagoFLF, Code New Roman, Commit Mono, Compagnon, Computer Modern, Courier Code, Courier Prime, Courrrier, DejaVu, Ductus, Fairfax HD, Fantasque Sans, FifteenTwenty, Fira Code, Fragment Mono, Frames Part One, FreeMono, Geist Mono, Hack, Heming, HIKARU MONO, iA Writer, Inconsolata, Interval, Iosevka, JetBrains Mono, Kikuta, Lab Mono, League Mono, Lekton, Liberation, LT Superior Mono, MapleMono, Martian Mono, Max Hana, Monoid, MonoMusic, Monor, Necto Mono, New Heterodox Mono, Not Courier Sans, OCR-A, Office Code Pro, Orbit, Panchi Mono, PT Mono, Roadiz Sans, Roboto Mono, RX100, Selectric, Server Mono, Sligoil, Snap-it Mono, Sometype Mono, Sono, Source Code Pro, Space Mono, Steps-Mono, Syne, Tabular, Toren, Ume fonts, Uncut Plan8, Verily Serif Mono, Victor Mono, Whois, Whois Mono
+**Monospace** (67): 3270, A MONO, Anka-Coder, Anonymous Pro, APL333, Azeret Mono, Basically A Mono, BIZ UDMincho, CATV 6X12 9, ChicagoFLF, Code New Roman, Commit Mono, Compagnon, Courier Code, Courrrier, Ductus, Fairfax HD, Fantasque Sans, FifteenTwenty, Fira Code, Fragment Mono, Frames Part One, Geist Mono, Hack, Heming, HIKARU MONO, iA Writer, Interval, Iosevka, Kikuta, Lab Mono, League Mono, Lekton, LT Superior Mono, MapleMono, Martian Mono, Max Hana, Monoid, MonoMusic, Monor, Necto Mono, New Heterodox Mono, Not Courier Sans, OCR-A, Office Code Pro, Orbit, Panchi Mono, PT Mono, Roadiz Sans, RX100, Selectric, Server Mono, Sligoil, Snap-it Mono, Sometype Mono, Sono, Space Mono, Steps-Mono, Syne, Tabular, Toren, Ume fonts, Uncut Plan8, Verily Serif Mono, Victor Mono, Whois, Whois Mono
 
-**Display** (88): Alfphabet, Amakan, Ancial, Anton, APL386, Array, Aujournuit, Autopia, Azabache, Basteleur, Bespoke Stencil, Betatron, Bevellier, Bilbo INC, Blocks on Blocks, Boeticher, Boxing, Brassia, Cambrian, Canarina, CAT Eckmann, Chubbo, Coconat, Commune Nuit Debout, Destra, Escapist Diaries, Fablab, Frick, Galgo, Gap Sans, Geom, Granturismo, GTL001, Gulax, Handjet, Heal the Web, Honey, Imogen, Isobare, JRUG PUNK, Kihim, Kobata, Kohinoor Zerone, Kola, Kultüre, LC Mogi, Le Murmure, Lment, Lobular, Malebolge, Manusquared, Messapia, Mourier, Nippo, NulTien, Ostrich Sans, Ouroboros, Outward, Paperwork, Pescante, Phosphène, Picaflor, PicNic, Piscolabis, Ranchers, Ribes, Roubaix Industrielle, Routed Gothic Font, Runic Sans, Résistance Générale, Saint, Savate, Segment, Slibinas, Solide Mirage, Stardom, Striper, Struggle, Styro, Sunday Masthead, Terminal Grotesque Open, TGL, Trickster, Trille, Typefesse, Victorianna, WonderType, Zina
+**Display** (87): Alfphabet, Amakan, Ancial, APL386, Array, Aujournuit, Autopia, Azabache, Basteleur, Bespoke Stencil, Betatron, Bevellier, Bilbo INC, Blocks on Blocks, Boeticher, Boxing, Brassia, Cambrian, Canarina, CAT Eckmann, Chubbo, Coconat, Commune Nuit Debout, Destra, Escapist Diaries, Fablab, Frick, Galgo, Gap Sans, Geom, Granturismo, GTL001, Gulax, Handjet, Heal the Web, Honey, Imogen, Isobare, JRUG PUNK, Kihim, Kobata, Kohinoor Zerone, Kola, Kultüre, LC Mogi, Le Murmure, Lment, Lobular, Malebolge, Manusquared, Messapia, Mourier, Nippo, NulTien, Ostrich Sans, Ouroboros, Outward, Paperwork, Pescante, Phosphène, Picaflor, PicNic, Piscolabis, Ranchers, Ribes, Roubaix Industrielle, Routed Gothic Font, Runic Sans, Résistance Générale, Saint, Savate, Segment, Slibinas, Solide Mirage, Stardom, Striper, Struggle, Styro, Sunday Masthead, Terminal Grotesque Open, TGL, Trickster, Trille, Typefesse, Victorianna, WonderType, Zina
 
-**Script / handwriting** (23): Aboensis, Borel, Boris, Britney, CirrusCumulus, Comico, Dancing Script, DOF, Glacier, Helvetia Verbundene, Kalam, Kaushan Script, Louise, Orchard Linear, Pecita, Pencerio, Punk Nova, Recursive, Roberte, Rosaline, Sharpie, Telma, Tribalium Neue
+**Script / handwriting** (22): Aboensis, Borel, Boris, Britney, CirrusCumulus, Comico, DOF, Glacier, Helvetia Verbundene, Kalam, Kaushan Script, Louise, Orchard Linear, Pecita, Pencerio, Punk Nova, Recursive, Roberte, Rosaline, Sharpie, Telma, Tribalium Neue
 
-**Blackletter** (14): Aktura, Astloch, Autobahn, Bluu, Centaury, Coaster Sans, Fivo Sans Modern, Grobe Deutschmeister, Jost, Sinistre, Standard Graf, UniFraktur, Westernic, Écrou
+**Blackletter** (13): Aktura, Astloch, Autobahn, Bluu, Centaury, Coaster Sans, Fivo Sans Modern, Grobe Deutschmeister, Sinistre, Standard Graf, UniFraktur, Westernic, Écrou
 
 **Pixel / bitmap** (17): 0xA000, ADAXI, Ampoule, Ark-es Typeface, Banquise, Borges, Flexi IBM VGA, Fontlab Font, Goozette, Luculent, Meyrin CERN terminal font, Profont, Space Notorious, Terminal Grotesque, Victor's Pixel Font, Vägra, xxQueen
 
@@ -75,14 +77,6 @@ Humanist sans with friendly curved out-strokes that add personality, designed by
 **Vibes:** playful, warm, curvy, approachable  
 Styles: Light, Light Italic, Regular, Italic, Medium, Medium Italic, Bold, Bold Italic  
 Folder: `Fontshare/Amulya/` · [page](https://www.fontshare.com/fonts/amulya)
-
-### Anton
-
-*Display · 1 style · SIL OFL 1.1 · by Vernon Adams*  
-Reworked traditional advertising sans, digitised with opened counters and optimised for bold web display.  
-**Vibes:** heavy, tight, shouting, headline-slab  
-Styles: Regular  
-Folder: `Fontshare/Anton/` · [page](https://www.fontshare.com/fonts/anton)
 
 ### Array
 
@@ -124,14 +118,6 @@ Refined successor to Be Vietnam, a sans designed with Vietnamese diacritics and 
 **Vibes:** diacritic-friendly, screen-legible, neutral, app-ready  
 Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
 Folder: `Fontshare/Be Vietnam Pro/` · [page](https://www.fontshare.com/fonts/beVietnam-pro)
-
-### Bebas Neue
-
-*Sans serif · 1 style · SIL OFL 1.1 · by Ryoichi Tsunekawa, Dharma Type*  
-Capital-only display sans for headlines, captions and titling, by Ryoichi Tsunekawa of Dharma Type.  
-**Vibes:** tall-caps, titling, poster, menu-board  
-Styles: Regular  
-Folder: `Fontshare/Bebas Neue/` · [page](https://www.fontshare.com/fonts/bebas-neue)
 
 ### Bespoke Sans
 
@@ -261,15 +247,6 @@ Google-commissioned redesign of Jacques Le Bailly's Crimson, a classic old-style
 Styles: ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
 Folder: `Fontshare/Crimson Pro/` · [page](https://www.fontshare.com/fonts/crimson-pro)
 
-### Dancing Script
-
-*Script / handwriting · 2 styles · variable (wght 400–700) · SIL OFL 1.1 · by Impallari Type*  
-Lively casual script with bouncing letters, large descending capitals, and 1950s script references.  
-**Vibes:** bouncy, retro-casual, luxe-packaging, invitations  
-Styles: Regular, Bold  
-Also listed on: Fontain  
-Folder: `Fontshare/Dancing Script/` · [page](https://www.fontshare.com/fonts/dancing-script)
-
 ### Epilogue
 
 *Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Tyler Finck, Etcetera Type Co*  
@@ -350,15 +327,6 @@ Five-weight monolinear slab serif with no curves at all; usually round forms bec
 Styles: Thin, Light, Regular, Medium, Bold  
 Folder: `Fontshare/Hoover/` · [page](https://www.fontshare.com/fonts/hoover)
 
-### JetBrains Mono
-
-*Monospace · 16 styles · variable (wght 100–800) · SIL OFL 1.1 · by JetBrains, Philipp Nurullin, Konstantin Bulenkov*  
-Monospace designed for developers and bundled in JetBrains IDEs, with OpenType ligatures.  
-**Vibes:** coder-focused, ligatured, ide, tall-x-height  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic  
-Also listed on: Modify  
-Folder: `Fontshare/JetBrains Mono/` · [page](https://www.fontshare.com/fonts/jet-brains-mono)
-
 ### Kalam
 
 *Script / handwriting · 3 styles · variable (wght 300–700) · SIL OFL 1.1 · by Indian Type Foundry*  
@@ -415,22 +383,6 @@ Print version of TypeTogether's Google Play Books serif, designed for comfortabl
 Styles: ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
 Folder: `Fontshare/Literata/` · [page](https://www.fontshare.com/fonts/literata)
 
-### Lora
-
-*Serif · 8 styles · variable (wght 400–700) · SIL OFL 1.1 · by Cyreal, Olga Karpushina, Alexei Vanyashin*  
-Contemporary text serif with calligraphic roots and moderate contrast, notable for brushed curves.  
-**Vibes:** calligraphic, bookish, balanced, long-reads  
-Styles: Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic  
-Folder: `Fontshare/Lora/` · [page](https://www.fontshare.com/fonts/lora)
-
-### Manrope
-
-*Sans serif · 7 styles · variable (wght 200–800) · SIL OFL 1.1 · by Mikhail Sharanda*  
-Modern sans by Mikhail Sharanda, developed between 2018 and 2021.  
-**Vibes:** techy-soft, geometric, logo-ready, ui-friendly  
-Styles: ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold  
-Folder: `Fontshare/Manrope/` · [page](https://www.fontshare.com/fonts/manrope)
-
 ### Melodrama
 
 *Sans serif · 5 styles · variable (wght 300–700) · ITF Free Font License (free for personal & commercial use) · by Shaily Patel*  
@@ -446,14 +398,6 @@ Low-contrast semi-condensed sans readable at very small sizes, traditional in fe
 **Vibes:** readable, small-size, traditional, sturdy  
 Styles: Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic  
 Folder: `Fontshare/Merriweather Sans/` · [page](https://www.fontshare.com/fonts/merriweather-sans)
-
-### Montserrat
-
-*Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly*  
-Geometric sans from Julieta Ulanovsky, begun as a postgraduate project in Buenos Aires and Kickstarter-funded.  
-**Vibes:** urban, geometric, buenos-aires, all-purpose-web  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Folder: `Fontshare/Montserrat/` · [page](https://www.fontshare.com/fonts/montserrat)
 
 ### Neco
 
@@ -478,31 +422,6 @@ Display sans inspired by sports jerseys, with curves straightened into horizonta
 **Vibes:** athletic, jersey, blocky, sporty  
 Styles: Extralight, Light, Regular, Medium, Bold  
 Folder: `Fontshare/Nippo/` · [page](https://www.fontshare.com/fonts/nippo)
-
-### Nunito
-
-*Sans serif · 16 styles · variable (wght 200–1000) · SIL OFL 1.1 · by Vernon Adams, Cyreal, Jacques Le Bailly*  
-Balanced sans with rounded terminals, designed mainly for display but usable for text.  
-**Vibes:** soft, rounded, kind, invitation-ish  
-Styles: ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Folder: `Fontshare/Nunito/` · [page](https://www.fontshare.com/fonts/nunito)
-
-### Oswald
-
-*Sans serif · 6 styles · variable (wght 200–700) · SIL OFL 1.1 · by Vernon Adams, Kalapi Gajjar, Cyreal*  
-Reworked classic gothic like Alternate Gothic, redrawn to fit the pixel grid of screens.  
-**Vibes:** condensed, newsprint, headline-tight, gothic  
-Styles: ExtraLight, Light, Regular, Medium, SemiBold, Bold  
-Also listed on: Open Foundry  
-Folder: `Fontshare/Oswald/` · [page](https://www.fontshare.com/fonts/oswald)
-
-### Outfit
-
-*Sans serif · 9 styles · variable (wght 100–900) · SIL OFL 1.1 · by On Brand Investments Pty Ltd, Rodrigo Fuenzalida*  
-Geometric sans created as the brand typeface of Outfit.io, inspired by its ligature-rich wordmark.  
-**Vibes:** brand-system, geometric, tech-startup, crisp  
-Styles: Thin, ExtraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold, Black  
-Folder: `Fontshare/Outfit/` · [page](https://www.fontshare.com/fonts/outfit)
 
 ### Pally
 
@@ -552,23 +471,6 @@ Humanist sans with clear, open forms and near-monolinear strokes, in ten styles.
 Styles: Light, Light Italic, Regular, Italic, Medium, Medium Italic, Bold, Bold Italic, Black, Black Italic  
 Folder: `Fontshare/Plein/` · [page](https://www.fontshare.com/fonts/plein)
 
-### Plus Jakarta Sans
-
-*Sans serif · 14 styles · variable (wght 200–800) · SIL OFL 1.1 · by Tokotype*  
-Geometric sans by Gumpita Rahayu of Tokotype, originally commissioned for Jakarta's city-collaboration identity.  
-**Vibes:** civic, geometric, friendly, app-ready  
-Styles: ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic  
-Folder: `Fontshare/Plus Jakarta Sans/` · [page](https://www.fontshare.com/fonts/plus-jakarta-sans)
-
-### Poppins
-
-*Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Jonny Pinhorn, Indian Type Foundry*  
-Geometric sans in the long tradition of the style, with letters constructed more rationally than usual.  
-**Vibes:** geometric, round, startup-friendly, ui-ready  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Also listed on: Open Foundry  
-Folder: `Fontshare/Poppins/` · [page](https://www.fontshare.com/fonts/poppins)
-
 ### Pramukh Rounded
 
 *Sans serif · 16 styles · variable (wght 200–900) · ITF Free Font License (free for personal & commercial use) · by Aarya Purohit, Indian Type Foundry*  
@@ -576,22 +478,6 @@ Very condensed sans with semicircular stroke ends, in 16 styles across eight wei
 **Vibes:** narrow, round-ended, space-saving, big-family  
 Styles: Extralight, Extralight Italic, Light, Light Italic, Semilight, Semilight Italic, Regular, Italic, Semibold, Semibold Italic, Bold, Bold Italic, Extrabold, Extrabold Italic, Black, Black Italic  
 Folder: `Fontshare/Pramukh Rounded/` · [page](https://www.fontshare.com/fonts/pramukh-rounded)
-
-### Public Sans
-
-*Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Pablo Impallari, Rodrigo Fuenzalida, Dan Williams, USWDS*  
-Strong, neutral sans for interfaces and text, developed for the US Web Design System from Libre Franklin.  
-**Vibes:** civic, neutral, utilitarian, government-site  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Folder: `Fontshare/Public Sans/` · [page](https://www.fontshare.com/fonts/public-sans)
-
-### Quicksand
-
-*Sans serif · 5 styles · variable (wght 300–700) · SIL OFL 1.1 · by Andrew Paglinawan*  
-Sans by Andrew Paglinawan built on geometric shapes, for display yet legible at small sizes.  
-**Vibes:** rounded, light-hearted, fashion-casual, soft  
-Styles: Light, Regular, Medium, SemiBold, Bold  
-Folder: `Fontshare/Quicksand/` · [page](https://www.fontshare.com/fonts/quicksand)
 
 ### Quilon
 
@@ -697,22 +583,6 @@ Informal sign-painter-style script family in five weights from Light to Black, n
 Styles: Light, Regular, Bold, Extrabold, Black  
 Folder: `Fontshare/Sharpie/` · [page](https://www.fontshare.com/fonts/sharpie)
 
-### Sora
-
-*Sans serif · 16 styles · variable (wght 100–800) · SIL OFL 1.1 · by Jonathan Barnbrook, Julián Moncada*  
-Sans commissioned for the SORA decentralised economy by Japanese tech company SORAMITSU, for branding and interfaces.  
-**Vibes:** crypto-tech, web3, interface, logotype  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic  
-Folder: `Fontshare/Sora/` · [page](https://www.fontshare.com/fonts/sora)
-
-### Space Grotesk
-
-*Sans serif · 5 styles · variable (wght 300–700) · SIL OFL 1.1 · by Florian Karsten*  
-Proportional sans derived from Colophon's fixed-width Space Mono, keeping its idiosyncratic details.  
-**Vibes:** quirky-techy, geometric-odd, startup, code-adjacent  
-Styles: Light, Regular, Medium, SemiBold, Bold  
-Folder: `Fontshare/Space Grotesk/` · [page](https://www.fontshare.com/fonts/space-grotesk)
-
 ### Spline Sans
 
 *Sans serif · 5 styles · variable (wght 300–700) · SIL OFL 1.1 · by Eben Sorkin, Mirko Velimirović*  
@@ -817,15 +687,6 @@ Slab member of the Trench superfamily, with prominent ink-traps, alongside Round
 Styles: Light, Regular, Medium, Semibold, Bold  
 Folder: `Fontshare/Trench Slab/` · [page](https://www.fontshare.com/fonts/trench-slab)
 
-### Work Sans
-
-*Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Wei Huang*  
-Family loosely based on early grotesques, with mid weights optimised for on-screen text at medium sizes.  
-**Vibes:** workaday, grotesque-rooted, screen-text, newsy  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Also listed on: Modify, Open Foundry  
-Folder: `Fontshare/Work Sans/` · [page](https://www.fontshare.com/fonts/work-sans)
-
 ### Zina
 
 *Display · 1 style · ITF Free Font License (free for personal & commercial use) · by Théo Guillard*  
@@ -845,15 +706,6 @@ Folder: `Fontshare/Zodiak/` · [page](https://www.fontshare.com/fonts/zodiak)
 ## Open Foundry
 
 <https://open-foundry.com/> · A curated platform for open-source typefaces, each with a short story.
-
-### Archivo
-
-*Sans serif · 18 styles · variable (wght 100–900, wdth 62–125) · SIL OFL 1.1 · by Hector Gatti*  
-Grotesque workhorse family from Omnibus-Type with many widths and weights, drawing on late nineteenth-century American gothic headline faces. Includes a wide-to-narrow variable build plus an Accessibility variant.  
-**Vibes:** sturdy, headline-ready, american gothic, flexible, loud  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Also listed on: Fontshare, Modify  
-Folder: `Open Foundry/Archivo/` · [page](https://open-foundry.com/fonts/archivo)
 
 ### Bagnard
 
@@ -890,14 +742,6 @@ Styles: Black, Bold, Regular
 Also listed on: Modify, Uncut  
 Folder: `Open Foundry/Gap Sans/` · [page](https://open-foundry.com/fonts/gap-sans)
 
-### Inter
-
-*Sans serif · 18 styles · variable (opsz 14–32, wght 100–900) · SIL OFL 1.1 · by Rasmus Andersson*  
-Screen-first sans by Rasmus Andersson with tall x-height, tuned spacing and a huge feature set; ships static Text and Display cuts plus variable fonts.  
-**Vibes:** utilitarian, ui-friendly, neutral, crisp, dense-text  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Folder: `Open Foundry/Inter/` · [page](https://open-foundry.com/fonts/inter)
-
 ### League Gothic
 
 *Sans serif · 4 styles · SIL OFL 1.1 · by Tyler Finck, Caroline Hadilaksono, Micah Rich*  
@@ -905,23 +749,6 @@ Revival of the Alternate Gothic news-headline sans, a tall, tightly set condense
 **Vibes:** tall, newspaper, condensed, punchy, poster-ready  
 Styles: Condensed, Regular, Condensed Italic, Italic  
 Folder: `Open Foundry/League Gothic/` · [page](https://open-foundry.com/fonts/league-gothic)
-
-### Liberation Sans
-
-*Sans serif · 4 styles · SIL OFL 1.1 · by Steve Matteson*  
-Metric-compatible stand-in for Arial and Helvetica, drawn by Steve Matteson as part of the Liberation family. Four styles, TrueType.  
-**Vibes:** neutral, familiar, office-document, helvetica-like, plain  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Open Foundry/Liberation Sans/` · [page](https://open-foundry.com/fonts/liberation-sans)
-
-### Libre Baskerville
-
-*Serif · 8 styles · variable (wght 400–700) · SIL OFL 1.1 · by Pablo Impallari, Rodrigo Fuenzalida*  
-Text-sized interpretation of the 1941 American Baskerville cuts by Impallari and Fuenzalida, with generous x-height and wide letters for on-screen reading.  
-**Vibes:** classic, readable, bookish, warm, traditional  
-Styles: Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic  
-Also listed on: Modify  
-Folder: `Open Foundry/Libre Baskerville/` · [page](https://open-foundry.com/fonts/libre-baskerville)
 
 ### M+ Type 1
 
@@ -956,14 +783,6 @@ Styles: Bold
 Also listed on: Uncut  
 Folder: `Open Foundry/Reglo/` · [page](https://open-foundry.com/fonts/reglo)
 
-### Roboto
-
-*Sans serif · 12 styles · variable (wght 100–900, wdth 75–100, ital 0–1) · Apache 2.0 · by Christian Robertson*  
-Google-era Android system face by Christian Robertson, mixing grotesque and geometric forms; this release includes static weights, condensed widths and a variable file.  
-**Vibes:** mechanical, friendly, ubiquitous, android, readable  
-Styles: Thin, Thin Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, Bold, Bold Italic, Black, Black Italic  
-Folder: `Open Foundry/Roboto/` · [page](https://open-foundry.com/fonts/roboto)
-
 ### Terminal Grotesque Open
 
 *Display · 1 style · SIL OFL 1.1 · by Raphaël Bastide, Jérémy Landes*  
@@ -971,14 +790,6 @@ Open-source monospaced-style display grotesque from Raphael Bastide and Jeremy L
 **Vibes:** retro-computing, rough, terminal, techy, poster-ready  
 Styles: Open  
 Folder: `Open Foundry/Terminal Grotesque Open/` · [page](https://open-foundry.com/fonts/terminal-grotesque-open)
-
-### TeX Gyre Heros
-
-*Sans serif · 4 styles · GUST Font License 1.0 · by Boguslaw Jackowski, Janusz Nowacki*  
-Helvetica-based family in the TeX Gyre project by Jackowski and Nowacki, offered in four styles and condensed counterparts with wide language coverage.  
-**Vibes:** swiss, neutral, scholarly, helvetica-like, workmanlike  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Open Foundry/TeX Gyre Heros/` · [page](https://open-foundry.com/fonts/tex-gyre-heros)
 
 ### Young Serif
 
@@ -1397,38 +1208,6 @@ A monospace by Wei Huang based on Helvetica-derived neutral forms, adapted for t
 Styles: Regular, Italic  
 Folder: `Uncut/Fragment Mono/` · [page](https://uncut.wtf/monospace/fragment-mono/)
 
-### Fraunces
-
-*Serif · 12 styles · variable (opsz 9–144, wght 100–900, SOFT 0–100, WONK 0–1) · SIL Open Font License 1.1 · by Flavia Zimbardi, Phaedra Charles*  
-A variable 'old style soft-serif' with axes for weight, optical size, softness and wonk, inspired by Windsor and Souvenir-era display serifs.  
-**Vibes:** soft, wonky, vintage, variable, characterful  
-Styles: Thin, Thin Italic, Light, Light Italic, Regular, Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, Black, Black Italic  
-Folder: `Uncut/Fraunces/` · [page](https://uncut.wtf/serif/fraunces/)
-
-### FreeMono
-
-*Monospace · 4 styles · GPL + font exception · by Primož Peterlin, Steve White*  
-The monospace member of GNU FreeFont, a Courier-like face with four styles and wide Unicode coverage.  
-**Vibes:** Courier-like, typewriter, wide coverage, open-source  
-Styles: Regular, Oblique, Bold, Bold Oblique  
-Folder: `Uncut/FreeMono/` · [page](https://uncut.wtf/monospace/freemono/)
-
-### FreeSans
-
-*Sans serif · 4 styles · GPL + font exception · by Primož Peterlin, Steve White*  
-The sans member of GNU FreeFont, a broad-coverage Helvetica-like face with four styles and wide Unicode script coverage.  
-**Vibes:** utilitarian, Helvetica-like, wide coverage, open-source  
-Styles: Regular, Oblique, Bold, Bold Oblique  
-Folder: `Uncut/FreeSans/` · [page](https://uncut.wtf/sans-serif/freesans/)
-
-### FreeSerif
-
-*Serif · 4 styles · GPL + font exception · by Primož Peterlin, Steve White*  
-The serif member of GNU FreeFont, a Times-like face with four styles and very wide Unicode script coverage.  
-**Vibes:** Times-like, wide coverage, workmanlike, open-source  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Uncut/FreeSerif/` · [page](https://uncut.wtf/serif/freeserif/)
-
 ### Frick
 
 *Display · 2 styles · SIL Open Font License 1.1 · by Dennis Grauel*  
@@ -1460,14 +1239,6 @@ Playful rework of Garamond in regular and italic, with deliberately oddball lett
 Styles: Regular, Italic  
 Also listed on: Modify  
 Folder: `Uncut/Garamon(d-t)/` · [page](https://uncut.wtf/display/garamon-d-t/)
-
-### Geist
-
-*Sans serif · 18 styles · variable (wght 100–900) · SIL OFL 1.1 · by Vercel, Basement Studio*  
-Geometric neo-grotesque by Vercel with a Swiss-inspired clarity, eighteen static cuts and variable files; made for developer-oriented UI and web design.  
-**Vibes:** swiss, neutral, techy, ui-ready, precise  
-Styles: Thin, Thin Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic, Black, Black Italic  
-Folder: `Uncut/Geist/` · [page](https://uncut.wtf/sans-serif/geist/)
 
 ### Geist Mono
 
@@ -1642,15 +1413,6 @@ A sans-serif family with a variable width and weight axis, with its roman and it
 **Vibes:** sleek, tech-minded, variable, branding  
 Styles: Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic  
 Folder: `Uncut/Instrument Sans/` · [page](https://uncut.wtf/sans-serif/instrument-sans/)
-
-### Instrument Serif
-
-*Serif · 2 styles · SIL Open Font License 1.1 · by Rodrigo Fuenzalida, Jordan Egstad*  
-A condensed display serif in regular and italic, with graceful high-contrast curves, good for headlines and pull quotes.  
-**Vibes:** condensed, elegant, editorial, high-contrast  
-Styles: Regular, Italic  
-Also listed on: Modify  
-Folder: `Uncut/Instrument Serif/` · [page](https://uncut.wtf/serif/instrument-serif/)
 
 ### Karrik
 
@@ -2209,14 +1971,6 @@ Styles: Thin, Thin Italic, UltraLight, UltraLight Italic, Light, Light Italic, R
 Also listed on: Modify, Open Foundry  
 Folder: `Fontain/Aileron/` · [page](https://www.fontain.org/aileron/index.html)
 
-### Arimo
-
-*Sans serif · 4 styles · Apache 2.0 · by Steve Matteson*  
-Metric-compatible Arial alternative in regular, bold and italics, tuned for screen reading.  
-**Vibes:** arial-like, neutral, screen-friendly, office, plain  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Fontain/Arimo/` · [page](https://www.fontain.org/arimo/index.html)
-
 ### Autobahn
 
 *Blackletter · 1 style · SIL OFL 1.1 · by Peter Wiegel*  
@@ -2249,14 +2003,6 @@ Monospaced coding face that mimics Times New Roman's feel, with regular, bold an
 Styles: Regular, Italic, Bold  
 Folder: `Fontain/Code New Roman/` · [page](https://www.fontain.org/code-new-roman/index.html)
 
-### Comic Neue
-
-*Sans serif · 6 styles · SIL OFL 1.1 · by Craig Rozynski*  
-Cleaned-up answer to Comic Sans with calmer proportions, offering angular variants and many weights.  
-**Vibes:** casual, friendly, comic, readable, informal  
-Styles: Light, Light Oblique, Regular, Oblique, Bold, Bold Oblique  
-Folder: `Fontain/Comic Neue/` · [page](https://www.fontain.org/comic-neue/index.html)
-
 ### Courier Code
 
 *Monospace · 4 styles · Bitstream Vera License*  
@@ -2264,14 +2010,6 @@ Courier-style monospace with slab serifs for coding, based on Bitstream Vera-lic
 **Vibes:** typewriter, coding, courier-like, monospace, retro  
 Styles: Roman, Italic, Bold, Bold Italic  
 Folder: `Fontain/Courier Code/` · [page](https://www.fontain.org/courier-code/index.html)
-
-### Courier Prime
-
-*Monospace · 4 styles · SIL OFL 1.1 · by Alan Dague-Greene*  
-A sturdier, nicer-looking Courier made for screenwriting, with four styles.  
-**Vibes:** screenplay, typewriter, warm, dark-color, classic  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Fontain/Courier Prime/` · [page](https://www.fontain.org/courier-prime/index.html)
 
 ### Dosis
 
@@ -2289,15 +2027,6 @@ Monospaced Fira derivative for programming, here in a single regular style.
 Styles: Regular  
 Folder: `Fontain/Fira Code/` · [page](https://www.fontain.org/fira-code/index.html)
 
-### Fira Sans
-
-*Sans serif · 32 styles · SIL OFL 1.1 · by Erik Spiekermann, Ralph du Carrois, Carrois Corporate, Edenspiekermann*  
-Humanist sans from Mozilla's Firefox OS project, with a large family of weights and widths.  
-**Vibes:** humanist, firefox, legible, ui, versatile-weights  
-Styles: Eight, Four, Hair, Thin, Two, Eight Italic, Four Italic, Hair Italic, Thin Italic, Two Italic, UltraLight, UltraLight Italic, ExtraLight, ExtraLight Italic, Light, Light Italic, Book, Book Italic, Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, +8 more  
-Also listed on: Fontshare  
-Folder: `Fontain/Fira Sans/` · [page](https://www.fontain.org/fira-sans/index.html)
-
 ### Grobe Deutschmeister
 
 *Blackletter · 1 style · SIL OFL 1.1 · by Peter Wiegel*  
@@ -2313,15 +2042,6 @@ Joined-up handwriting script revived from a 1901 design by Carl Albert Fahrenwal
 **Vibes:** schoolhand, joined-script, historic, neat, handwritten  
 Styles: Regular  
 Folder: `Fontain/Helvetia Verbundene/` · [page](https://www.fontain.org/helvetia-verbundene/index.html)
-
-### Inconsolata
-
-*Monospace · 2 styles · SIL OFL 1.1 · by Raph Levien*  
-Humanist monospace for code with regular and bold, tuned for printed listings and screens.  
-**Vibes:** coding, humanist-mono, clear, terminal, balanced  
-Styles: Regular, Bold  
-Also listed on: Modify  
-Folder: `Fontain/Inconsolata/` · [page](https://www.fontain.org/inconsolata/index.html)
 
 ### Junction
 
@@ -2380,15 +2100,6 @@ OpenType math-oriented reworking of Hermann Zapf's Euler, a calligraphic upright
 Styles: Medium  
 Folder: `Fontain/Neo Euler/` · [page](https://www.fontain.org/ams-euler/index.html)
 
-### Nimbus Sans L
-
-*Sans serif · 8 styles · GPL with font exception · by URW++, Valek Filippov*  
-Helvetica-compatible sans from URW++, with condensed variants and added Cyrillic glyphs.  
-**Vibes:** helvetica-like, neutral, ubiquitous, unix-classic, plain  
-Styles: ReguCond, ReguCondItal, ReguItal, Regular, Bold, BoldCond, BoldCondItal, BoldItalic  
-Also listed on: Open Foundry  
-Folder: `Fontain/Nimbus Sans L/` · [page](https://www.fontain.org/nimbus-sans-l/index.html)
-
 ### OCR-A
 
 *Monospace · 1 style · unknown — see site · by John Sauter*  
@@ -2422,15 +2133,6 @@ Styles: Regular
 Also listed on: Modify  
 Folder: `Fontain/Pressuru/` · [page](https://www.fontain.org/pressuru/index.html)
 
-### PT Serif
-
-*Serif · 4 styles · ParaType Free Font License · by Alexandra Korolkova, Olga Umpeleva, Vladimir Yefimov*  
-Transitional text serif from ParaType with caption cuts, covering many European and Cyrillic languages.  
-**Vibes:** transitional, readable, russian-roots, text, steady  
-Styles: Regular, Italic, Bold, Bold Italic  
-Also listed on: Modify  
-Folder: `Fontain/PT Serif/` · [page](https://www.fontain.org/pt-serif/index.html)
-
 ### Quattrocento
 
 *Serif · 2 styles · SIL OFL 1.1 · by Pablo Impallari*  
@@ -2438,22 +2140,6 @@ Classic, sober serif with regular and bold, inspired by Renaissance book types.
 **Vibes:** renaissance, sober, bookish, dignified, traditional  
 Styles: Regular, Bold  
 Folder: `Fontain/Quattrocento/` · [page](https://www.fontain.org/quattrocento/index.html)
-
-### Raleway
-
-*Sans serif · 1 style · SIL OFL 1.1 · by Matt McInerney*  
-Elegant thin sans in the sprawling Raleway family, here offered in a single style.  
-**Vibes:** elegant, thin, geometric-ish, stylish, display  
-Styles: Thin  
-Folder: `Fontain/Raleway/` · [page](https://www.fontain.org/raleway/index.html)
-
-### Roboto Mono
-
-*Monospace · 10 styles · Apache 2.0 · by Christian Robertson*  
-Monospaced companion to Roboto in many weights with italics, built for code and tabular data.  
-**Vibes:** coding, roboto, tidy, android-ish, editor  
-Styles: Thin, Thin Italic, Light, Light Italic, Regular, Italic, Medium, Medium Italic, Bold, Bold Italic  
-Folder: `Fontain/Roboto Mono/` · [page](https://www.fontain.org/roboto-mono/index.html)
 
 ### Rosario
 
@@ -2478,15 +2164,6 @@ Schoolbook-print sans by Peter Wiegel in regular and bold.
 **Vibes:** schoolbook, simple, friendly, plain, handwritten-print  
 Styles: Regular, Bold  
 Folder: `Fontain/Simple Print/` · [page](https://www.fontain.org/simple-print/index.html)
-
-### Source Code Pro
-
-*Monospace · 7 styles · SIL OFL 1.1 · by Adobe Systems*  
-Adobe's monospace for coding environments, in seven weights.  
-**Vibes:** coding, adobe, tidy, readable, ide  
-Styles: ExtraLight, Light, Regular, Medium, Semibold, Bold, Black  
-Also listed on: Modify  
-Folder: `Fontain/Source Code Pro/` · [page](https://www.fontain.org/source-code-pro/index.html)
 
 ### Standard Graf
 
@@ -2684,14 +2361,6 @@ Modular low-resolution typeface loosely based on Excoffon's Banco, made to be al
 Styles: Regular  
 Folder: `Modify/Banquise/` · [page](https://usemodify.com/fonts/banquise/)
 
-### Barlow
-
-*Sans serif · 6 styles · SIL OFL 1.1 · by Jeremy Tribby, Nguyễn Hồng Nhung*  
-Slightly rounded low-contrast grotesk superfamily in normal, semi-condensed and condensed widths, drawn from Californian highway signs and transit.  
-**Vibes:** road-signage, californian, friendly, wide family, ui-ready  
-Styles: ExtraLight, ExtraLight Italic, Regular, Italic, Black, Black Italic  
-Folder: `Modify/Barlow/` · [page](https://usemodify.com/fonts/barlow/)
-
 ### Bluu
 
 *Blackletter · 3 styles · SIL OFL 1.1 · by velvetyne, Jean-Baptiste Morizot*  
@@ -2731,14 +2400,6 @@ Extremely minimal stylised geometric typeface reduced to the essentials.
 **Vibes:** minimal, stencil-like, graphic, stark, quirky  
 Styles: Medium  
 Folder: `Modify/C reduci/` · [page](https://usemodify.com/fonts/c-reduci/)
-
-### Caladea
-
-*Serif · 4 styles · Apache License, Version 2.0 · by Carolina Giovagnoli, Andres Torresi*  
-Friendly modern serif metric-compatible with Microsoft's Cambria, in four styles.  
-**Vibes:** text-serif, office-compatible, friendly, solid, readable  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Modify/Caladea/` · [page](https://usemodify.com/fonts/caladea/)
 
 ### Canola
 
@@ -2812,14 +2473,6 @@ Chunky 1970s-style display face blending blackletter hints with geometric shapes
 Styles: Regular  
 Folder: `Modify/Coaster Sans/` · [page](https://usemodify.com/fonts/coaster-sans/)
 
-### Computer Modern
-
-*Monospace · 15 styles · GNU General Public License · by Donald Knuth*  
-Donald Knuth's TeX family with serif, sans and mono relatives in many styles, rendered for the web.  
-**Vibes:** academic, tex, mathematical, bookish, classic  
-Styles: Light, LightOblique, Medium, Regular, Roman, RomanSlanted, Italic, Oblique, UprightItalic, SemiBold, SemiBoldOblique, Bold, BoldSlanted, BoldItalic, BoldOblique  
-Folder: `Modify/Computer Modern/` · [page](https://usemodify.com/fonts/computer-modern/)
-
 ### Cormorant
 
 *Serif · 10 styles · SIL OFL 1.1 · by Catharsis Fonts*  
@@ -2827,14 +2480,6 @@ Extravagant display serif inspired by Garamond heritage, in many weights and opt
 **Vibes:** elegant, high-contrast, garalde, refined, display-serif  
 Styles: Light, Light Italic, Regular, Italic, Book, Book Italic, Semibold, Semibold Italic, Bold, Bold Italic  
 Folder: `Modify/Cormorant/` · [page](https://usemodify.com/fonts/cormorant/)
-
-### DejaVu
-
-*Monospace · 13 styles · Public Domain + Bitstream Vera Fonts Copyright + Arev Fonts Copyright · by Štěpán Roh, other*  
-Very wide-coverage sans, serif and mono family extending Bitstream Vera for broad Unicode support.  
-**Vibes:** utilitarian, wide-coverage, linux, workhorse, plain  
-Styles: ExtraLight, Book, Condensed, Condensed Italic, Condensed Oblique, Italic, Oblique, Bold, Condensed Bold, Bold Italic, Bold Oblique, Condensed Bold Italic, Condensed Bold Oblique  
-Folder: `Modify/DejaVu/` · [page](https://usemodify.com/fonts/dejavu/)
 
 ### DiamondGrotesk
 
@@ -2867,15 +2512,6 @@ Rounded, generative sans-mono built from traditional roman calligraphy paths tra
 **Vibes:** calligraphic-skeleton, rounded, systematic, scripty, monoline  
 Styles: Calligraphic, Geometric, Regular  
 Folder: `Modify/Ductus/` · [page](https://usemodify.com/fonts/ductus/)
-
-### EB Garamond
-
-*Serif · 6 styles · SIL OFL 1.1 · by Georg Mayr-Duffner*  
-Careful revival of Claude Garamont's Renaissance types with Latin, Greek and Cyrillic.  
-**Vibes:** renaissance, bookish, classical, elegant, scholarly  
-Styles: 08 Regular, 12 Regular, AllSC, Regular, 08 Italic, 12 Italic  
-Also listed on: Open Foundry  
-Folder: `Modify/EB Garamond/` · [page](https://usemodify.com/fonts/eb-garamond/)
 
 ### Elvenes
 
@@ -3110,14 +2746,6 @@ Organic damaged-graphic typeface drawn from atmospheric pressure maps and isobar
 Styles: Regular  
 Folder: `Modify/Isobare/` · [page](https://usemodify.com/fonts/isobare/)
 
-### Jost
-
-*Blackletter · 18 styles · SIL OFL 1.1 · by Indestructible Type*  
-Futura-inspired geometric sans from Indestructible Type with a large family of weights.  
-**Vibes:** futura-like, geometric, stylish, branding, crisp  
-Styles: Hairline, Hairline Italic, Thin, Thin Italic, Light, Light Italic, Book, Book Italic, Medium, Medium Italic, Semi, Semi Italic, Bold, Bold Italic, Heavy, Heavy Italic, Black, Black Italic  
-Folder: `Modify/Jost/` · [page](https://usemodify.com/fonts/jost/)
-
 ### JRUG PUNK
 
 *Display · 1 style · Apache License, Version 2.0 · by JO 753*  
@@ -3134,14 +2762,6 @@ Medievalist's serif with deep character support for historical scripts and varia
 Styles: Cond Light, Light, Cond Light Italic, Light Italic, Cond, Exp, Regular, Cond Italic, Exp Italic, SmCond Medium, SmCond Medium Italic, SmExp SmBold, SmExp SmBold Italic, Bold, Bold Italic  
 Also listed on: Fontain, Open Foundry  
 Folder: `Modify/Junicode/` · [page](https://usemodify.com/fonts/junicode/)
-
-### Karla
-
-*Sans serif · 4 styles · SIL OFL 1.1 · by Jonny Pinhorn*  
-Quirky grotesque sans by Jonny Pinhorn in four styles.  
-**Vibes:** quirky, friendly, grotesque, web, casual  
-Styles: Regular, Italic, Bold, BoldItalic  
-Folder: `Modify/Karla/` · [page](https://usemodify.com/fonts/karla/)
 
 ### Karmilla
 
@@ -3165,14 +2785,6 @@ Variable coding monospace by Tyler Finck with a grotesque-like feel and eight st
 **Vibes:** coding, variable, grotesque-mono, clean-ish, techy  
 Styles: Thin, UltraLight, Light, Regular, Medium, SemiBold, Bold, ExtraBold  
 Folder: `Modify/League Mono/` · [page](https://usemodify.com/fonts/league-mono/)
-
-### Liberation
-
-*Monospace · 4 styles · Liberation Font License · by Red Hat*  
-Metric-compatible replacements for common Windows fonts, with sans, serif and mono sets.  
-**Vibes:** metric-compatible, utilitarian, system, neutral, ubiquitous  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Modify/Liberation/` · [page](https://usemodify.com/fonts/liberation/)
 
 ### Limousine
 
@@ -3366,15 +2978,6 @@ Hand-drawn script with large character set including Cyrillic, based on Philippe
 Styles: Book  
 Folder: `Modify/Pecita/` · [page](https://usemodify.com/fonts/pecita/)
 
-### Playfair Display
-
-*Serif · 6 styles · SIL OFL 1.1 · by Claus Eggers Sørensen*  
-Transitional display serif with high contrast, inspired by 18th-century Enlightenment-era type.  
-**Vibes:** high-contrast, elegant, editorial, headline, classic  
-Styles: Regular, Italic, Bold, Bold Italic, Black, Black Italic  
-Also listed on: Fontain  
-Folder: `Modify/Playfair Display/` · [page](https://usemodify.com/fonts/playfair-display/)
-
 ### Profont
 
 *Pixel / bitmap · 1 style · MIT License (MIT) · by Andrew Welch*  
@@ -3398,14 +3001,6 @@ ParaType's monospace with multilingual coverage.
 **Vibes:** mono, multilingual, practical, plain, russian-roots  
 Styles: Regular, Bold  
 Folder: `Modify/PT Mono/` · [page](https://usemodify.com/fonts/pt-mono/)
-
-### PT Sans
-
-*Sans serif · 4 styles · SIL OFL 1.1 + ParaType Free Font Licensing Agreement · by ParaType*  
-ParaType humanist sans with an extensive character set, built for public-use projects.  
-**Vibes:** humanist, public-interface, multilingual, readable, plain  
-Styles: Regular, Italic, Bold, Bold Italic  
-Folder: `Modify/PT Sans/` · [page](https://usemodify.com/fonts/pt-sans/)
 
 ### Ptah
 
@@ -3471,14 +3066,6 @@ Clean implementation of the single-stroke lettering found on technical drawings 
 Styles: Regular, Half-Italic, Italic  
 Folder: `Modify/Routed Gothic Font/` · [page](https://usemodify.com/fonts/routed-gothic-font/)
 
-### Rubik
-
-*Sans serif · 10 styles · SIL OFL 1.1 · by Hubert and Fischer*  
-Slightly rounded sans from Hubert & Fischer in twelve styles.  
-**Vibes:** rounded-corners, friendly, ui, web, modern-ish  
-Styles: Light, Light Italic, Regular, Italic, Medium, Medium Italic, Bold, Bold Italic, Black, Black Italic  
-Folder: `Modify/Rubik/` · [page](https://usemodify.com/fonts/rubik/)
-
 ### Rumeur
 
 *Sans serif · 1 style · SIL OFL 1.1 · by Groupe CCC*  
@@ -3542,14 +3129,6 @@ Soft variable monospace (or proportional) with rounded forms by Tyler Finck.
 **Vibes:** soft, variable, rounded, friendly, mono  
 Styles: ExtraLight, Light, Regular, Bold, ExtraBold  
 Folder: `Modify/Sono/` · [page](https://usemodify.com/fonts/sono/)
-
-### Source Sans Pro
-
-*Sans serif · 12 styles · SIL OFL 1.1 · by Adobe*  
-Adobe's first open-source family, a humanist sans for user interfaces in twelve styles.  
-**Vibes:** humanist, ui, neutral, balanced, versatile-weights  
-Styles: ExtraLight, ExtraLight Italic, Light, Light Italic, Regular, Italic, Semibold, Semibold Italic, Bold, Bold Italic, Black, Black Italic  
-Folder: `Modify/Source Sans Pro/` · [page](https://usemodify.com/fonts/source-sans-pro/)
 
 ### Source Serif Pro
 
